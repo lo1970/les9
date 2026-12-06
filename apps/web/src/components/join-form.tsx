@@ -6,10 +6,21 @@ import Link from 'next/link';
 import { useState } from 'react';
 import type { FormEvent } from 'react';
 
+/** Numéro international vers E.164, par exemple +32400000000. Vide ou invalide : null. */
+export function toE164(raw: string): string | null {
+  const compact = raw.trim().replace(/[\s().-]/g, '');
+  const withPlus = compact.startsWith('00') ? `+${compact.slice(2)}` : compact;
+  if (!/^\+[1-9]\d{7,14}$/.test(withPlus)) {
+    return null;
+  }
+  return withPlus;
+}
+
 const ERROR_KEYS = {
   first_name: 'join.err.first_name',
   last_name: 'join.err.last_name',
   email: 'join.err.email',
+  phone: 'join.err.phone',
   country: 'join.err.country',
   city: 'join.err.city',
   groups: 'join.err.groups',
@@ -30,9 +41,20 @@ export function JoinForm({ locale, groups }: { locale: Locale; groups: string[] 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
-    setPending(true);
     setDone(false);
     setUnavailable(false);
+    const phoneInput = form.elements.namedItem('phone');
+    const rawPhone = phoneInput instanceof HTMLInputElement ? phoneInput.value : '';
+    const e164 = toE164(rawPhone);
+    if (!e164) {
+      setErrors(['phone']);
+      setPending(false);
+      return;
+    }
+    if (phoneInput instanceof HTMLInputElement) {
+      phoneInput.value = e164;
+    }
+    setPending(true);
     setErrors([]);
     try {
       const response = await fetch('/api/adherer.php', {
@@ -107,6 +129,20 @@ export function JoinForm({ locale, groups }: { locale: Locale; groups: string[] 
       <label>
         <span>{translate(locale, 'join.email')}</span>
         <input name="email" type="email" autoComplete="email" required maxLength={200} />
+      </label>
+      <label>
+        <span>{translate(locale, 'join.phone')}</span>
+        <input
+          name="phone"
+          type="tel"
+          autoComplete="tel"
+          inputMode="tel"
+          required
+          maxLength={24}
+          placeholder="+32 4xx xx xx xx"
+          title="+32 4xx xx xx xx"
+        />
+        <span className="hint">{translate(locale, 'join.phoneHint')}</span>
       </label>
       <label>
         <span>{translate(locale, 'join.country')}</span>

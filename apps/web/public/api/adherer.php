@@ -22,6 +22,7 @@ const MESSAGES = [
         'first_name' => 'Le prénom est obligatoire.',
         'last_name' => 'Le nom est obligatoire.',
         'email' => "L'adresse e-mail n'est pas valable.",
+        'phone' => 'Le téléphone mobile est obligatoire, au format international (+32 4xx xx xx xx).',
         'country' => 'Le pays est obligatoire.',
         'city' => 'La ville est trop longue.',
         'groups' => "Un groupe thématique indiqué n'est pas reconnu.",
@@ -38,6 +39,7 @@ const MESSAGES = [
         'first_name' => 'De voornaam is verplicht.',
         'last_name' => 'De naam is verplicht.',
         'email' => 'Het e-mailadres is niet geldig.',
+        'phone' => 'Het mobiele nummer is verplicht, in internationale vorm (+32 4xx xx xx xx).',
         'country' => 'Het land is verplicht.',
         'city' => 'De stad is te lang.',
         'groups' => 'Een opgegeven thematische groep wordt niet herkend.',
@@ -117,6 +119,19 @@ function field(string $key): string
 function clean(string $value): string
 {
     return str_replace(["\r", "\n"], ' ', $value);
+}
+
+/** Format international vers E.164. Exemple de forme : +32 4xx xx xx xx. */
+function to_e164(string $raw): ?string
+{
+    $compact = preg_replace('/[\s().\-]/', '', trim($raw)) ?? '';
+    if (str_starts_with($compact, '00')) {
+        $compact = '+' . substr($compact, 2);
+    }
+    if (preg_match('/^\+[1-9]\d{7,14}$/', $compact) !== 1) {
+        return null;
+    }
+    return $compact;
 }
 
 function docroot(): string
@@ -261,6 +276,7 @@ $errors = [];
 $first = clean(field('first_name'));
 $last = clean(field('last_name'));
 $email = clean(field('email'));
+$phone = to_e164(field('phone'));
 $country = clean(field('country'));
 $city = clean(field('city'));
 $national = clean(field('national'));
@@ -273,6 +289,9 @@ if ($last === '' || strlen($last) > 80) {
 }
 if (filter_var($email, FILTER_VALIDATE_EMAIL) === false || strlen($email) > 200) {
     $errors[] = 'email';
+}
+if ($phone === null) {
+    $errors[] = 'phone';
 }
 if ($country === '' || strlen($country) > 80) {
     $errors[] = 'country';
@@ -322,6 +341,7 @@ $record = [
     'first_name' => $first,
     'last_name' => $last,
     'email' => $email,
+    'phone' => $phone,
     'country' => $country,
     'city' => $city,
     'groups' => array_values($groups),

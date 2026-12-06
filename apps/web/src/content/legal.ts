@@ -14,14 +14,15 @@ const fr = {
     {
       heading: 'Données enregistrées',
       paragraphs: [
-        'Le formulaire demande le prénom, le nom, l’adresse e-mail, le pays, la ville si elle est indiquée, les groupes thématiques cochés, le groupe national s’il est indiqué, la confirmation d’avoir lu les 10 principes de la Charte, et la confirmation d’accepter l’enregistrement.',
+        'Le formulaire demande le prénom, le nom, l’adresse e-mail, le téléphone mobile, le pays, la ville si elle est indiquée, les groupes thématiques cochés, le groupe national s’il est indiqué, la confirmation d’avoir lu les 10 principes de la Charte, et la confirmation d’accepter l’enregistrement.',
+        'Le téléphone mobile est conservé au format international. Il sert au contact lié à l’adhésion.',
         'La date d’envoi est ajoutée. L’adresse réseau n’est pas écrite dans le fichier des adhésions.',
       ],
     },
     {
       heading: 'Finalité et base',
       paragraphs: [
-        'Ces informations servent à enregistrer l’adhésion au mouvement. La base est le consentement donné par les deux cases obligatoires.',
+        'Ces informations servent à enregistrer l’adhésion au mouvement et à contacter la personne à ce sujet, notamment par téléphone mobile. La base est le consentement donné par les deux cases obligatoires.',
         'Aucun e-mail n’est envoyé. Un envoi ultérieur reste à brancher (TODO).',
       ],
     },
@@ -91,14 +92,15 @@ const nl = {
     {
       heading: 'Geregistreerde gegevens',
       paragraphs: [
-        'Het formulier vraagt de voornaam, de naam, het e-mailadres, het land, de stad als die is vermeld, de aangevinkte thematische groepen, de nationale groep als die is vermeld, de bevestiging de 10 beginselen van het Handvest te hebben gelezen, en de bevestiging van de registratie.',
+        'Het formulier vraagt de voornaam, de naam, het e-mailadres, de mobiele telefoon, het land, de stad als die is vermeld, de aangevinkte thematische groepen, de nationale groep als die is vermeld, de bevestiging de 10 beginselen van het Handvest te hebben gelezen, en de bevestiging van de registratie.',
+        'Het mobiele nummer wordt in internationale vorm bewaard. Het dient voor contact over de aansluiting.',
         'De verzenddatum wordt toegevoegd. Het netwerkadres wordt niet in het aansluitingsbestand geschreven.',
       ],
     },
     {
       heading: 'Doel en grondslag',
       paragraphs: [
-        'Deze gegevens dienen om de aansluiting bij de beweging te registreren. De grondslag is de toestemming via de twee verplichte vakjes.',
+        'Deze gegevens dienen om de aansluiting bij de beweging te registreren en de persoon daarover te contacteren, met name via de mobiele telefoon. De grondslag is de toestemming via de twee verplichte vakjes.',
         'Er wordt geen e-mail verstuurd. Een latere verzending moet nog worden aangesloten (TODO).',
       ],
     },

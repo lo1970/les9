@@ -1,10 +1,10 @@
 import { isRequiredLocale } from '@les9/domain';
-import { translate } from '@les9/i18n';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
 import { SiteFooter } from '../../components/site-footer';
 import { SiteHeader } from '../../components/site-header';
+import { SITE_URL } from '../../lib/site';
 import '../globals.css';
 
 export function generateStaticParams() {
@@ -13,23 +13,21 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: 'Les Neufs',
+    template: '%s · Les Neufs',
+  },
+  applicationName: 'Les Neufs',
+  robots: { index: true, follow: true },
+  icons: { icon: '/favicon.svg' },
+};
+
 type LocaleLayoutProps = {
   children: ReactNode;
   params: Promise<{ locale: string }>;
 };
-
-export async function generateMetadata({ params }: LocaleLayoutProps): Promise<Metadata> {
-  const { locale } = await params;
-  if (!isRequiredLocale(locale)) {
-    return {};
-  }
-
-  return {
-    title: translate(locale, 'meta.title'),
-    description: translate(locale, 'meta.description'),
-    robots: { index: false, follow: false },
-  };
-}
 
 export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
   const { locale } = await params;

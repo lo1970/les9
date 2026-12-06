@@ -1,8 +1,8 @@
 # Les9
 
-Squelette : un site, une application iOS/Android et une API dans le même dépôt. Les types et les textes français et néerlandais sont partagés.
+Squelette : un site, une application iOS/Android et une API dans le même dépôt. Les types et les textes d'interface français et néerlandais sont partagés.
 
-Ce dépôt se construit en local et en CI. Il ne déploie rien, ne publie rien sur un store, et ne contient aucun secret. Le contenu réel de Les9 n'est pas inventé ici.
+Le site public des Neufs est un export statique. Ses textes viennent de `content/fr/dossier-fondateur.md`. Le formulaire d'adhésion est en PHP 8. La mise en ligne est décrite dans [deploy/README-deploy.md](deploy/README-deploy.md). Ce dépôt ne déploie rien, ne publie rien sur un store, et ne contient aucun secret.
 
 La stack est celle de la pull request [lo1970/gazetlocal#1](https://github.com/lo1970/gazetlocal/pull/1) (branche `cursor/squelette-monorepo-7589`). Le détail est dans [docs/architecture.md](docs/architecture.md).
 
@@ -29,7 +29,7 @@ pnpm install
 pnpm dev:web
 ```
 
-Le site écoute sur le port 3000. `/` envoie vers `/fr`. `/nl` est le néerlandais.
+Le site écoute sur le port 3000. Ouvrir `/fr/` (la redirection de `/` est faite par Apache, pas par le serveur de développement). `/nl/` est la coque néerlandaise.
 
 ```bash
 pnpm dev:api

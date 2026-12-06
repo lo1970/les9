@@ -1,26 +1,20 @@
 import { isRequiredLocale } from '@les9/domain';
-import { translate } from '@les9/i18n';
-import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
+import { SITE_URL } from '../../../lib/site';
+import PrivacyPolicyPage from '../confidentialite/page';
 
-type PrivacyProps = {
-  params: Promise<{ locale: string }>;
-};
+type PageProps = { params: Promise<{ locale: string }> };
 
-export default async function PrivacyPage({ params }: PrivacyProps) {
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
   if (!isRequiredLocale(locale)) {
-    notFound();
+    return {};
   }
-
-  return (
-    <main id="contenu" className="prose">
-      <p className="kicker">{translate(locale, 'app.name')}</p>
-      <h1>{translate(locale, 'privacy.title')}</h1>
-      <p>{translate(locale, 'privacy.lead')}</p>
-      <p>{translate(locale, 'privacy.minimization')}</p>
-      <p>{translate(locale, 'privacy.noAnalytics')}</p>
-      <p>{translate(locale, 'privacy.hosting')}</p>
-      <p>{translate(locale, 'privacy.noAccount')}</p>
-    </main>
-  );
+  return {
+    title: 'Confidentialité',
+    robots: { index: false, follow: true },
+    alternates: { canonical: `${SITE_URL}/${locale}/confidentialite/` },
+  };
 }
+
+export default PrivacyPolicyPage;

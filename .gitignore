@@ -19,3 +19,8 @@ apps/mobile/android/
 npm-debug.*
 .DS_Store
 coverage/
+apps/web/out/
+apps/web/public/api/config.php
+*.jsonl
+*.sqlite
+*.sqlite3

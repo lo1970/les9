@@ -6,11 +6,11 @@ Les9 reprend la stack et la forme du squelette de [gazetlocal#1](https://github.
 
 Un seul langage, TypeScript, relie les trois faces. Les types vivent dans `@les9/domain`. Les textes d'interface vivent dans `@les9/i18n`.
 
-**Web — Next.js 16 (React).** Pages servies par le serveur, une URL par langue (`/fr`, `/nl`), pas de script tiers. `/` redirige vers `/fr`. Next.js partage React avec le mobile.
+**Web — Next.js 16 (React), export statique.** `output: 'export'`, barres finales, images non optimisées. Une URL par langue (`/fr`, `/nl`), pas de script tiers. En production, Apache renvoie `/` vers `/fr/`. Next.js partage React avec le mobile. Le formulaire d'adhésion est un script PHP 8 (`apps/web/public/api/adherer.php`), pas l'API Hono.
 
 **Mobile — Expo SDK 58 (React Native).** Une seule base vise iOS et Android. Elle importe les mêmes types et les mêmes catalogues. Le squelette exporte un bundle web pour prouver que l'application se construit, sans certificat ni store.
 
-**API — Hono sur Node.js 22.** Petit serveur TypeScript, testé sans base et sans compte cloud. Le dépôt vide (`EmptyGazetteStore`) tient la place du stockage.
+**API — Hono sur Node.js 22.** Petit serveur TypeScript du squelette (gazettes), testé sans base et sans compte cloud. Le site public ne l'appelle pas. Le dépôt vide (`EmptyGazetteStore`) tient la place du stockage.
 
 **Monorepo — pnpm 10.** Web, mobile, API et paquets partagés, avec une CI unique : format, lint, types, tests, build.
 
@@ -50,23 +50,23 @@ Le CORS n'est pas ouvert.
 
 - Catalogues complets : français et néerlandais.
 - Catalogue partiel : anglais, présent, non routé.
-- Le site redirige `/` vers `/fr`.
+- En production, `.htaccess` redirige `/` vers `/fr/`. En local, ouvrir `/fr/`.
 - L'application mobile bascule la langue dans l'écran, sur les mêmes clés.
 - Aucune police distante : la pile système évite un appel vers un tiers.
 
 ## Données
 
-- Pas de compte, pas de profil, pas de géolocalisation.
-- Pas d'analytics tiers. La télémétrie Next.js et Expo est désactivée dans la CI.
-- Hébergement européen plus tard, seulement avec l'accord de Lo. Rien n'est déployé.
-- Pas de secret. Pas de `.env`. Pas de clé. Pas de mot de passe.
-- Le squelette envoie `noindex`.
-- L'API n'écrit que le port d'écoute. Elle ne journalise pas les en-têtes d'un visiteur.
+- Pas de compte, pas de profil, pas de géolocalisation. Le formulaire d'adhésion écrit un fichier hors docroot (voir `deploy/README-deploy.md`). Aucun e-mail n'est envoyé.
+- Pas d'analytics tiers, pas de cookie non essentiel, pas de bannière. La télémétrie Next.js et Expo est désactivée dans la CI.
+- Rien n'est déployé. Le nom de l'hébergeur n'est pas dans le dépôt. Mettre en ligne exige l'accord de Lo.
+- Pas de secret. `config.php` n'est pas versionné. Pas de `.env`. Pas de clé. Pas de mot de passe.
+- Les pages publiques sont indexables, avec canonique `https://les9.laurentjans.be`. L'alias `/privacy/` reste en `noindex`.
+- L'API Hono n'écrit que le port d'écoute. Elle ne journalise pas les en-têtes d'un visiteur.
 
 ## Spécifique à Les9
 
 - Dépôt public `lo1970/les9`. Noms `@les9/*`.
-- Les textes visibles disent « Les9 » et qu'aucun contenu réel n'est en place. Ils ne reprennent pas le pitch ni les articles d'un autre produit.
+- Les textes du mouvement sont le dossier fondateur, copié dans `content/fr/dossier-fondateur.md`, sans réécriture. Le site les affiche en français. Le néerlandais a la navigation, pas encore ces textes.
 - Le modèle « gazette / actualité / annonce » est celui du squelette de référence. Que Les9 soit ce produit-là reste une question ouverte : [questions-pour-lo.md](questions-pour-lo.md).
 
 ## Écarts qui restent

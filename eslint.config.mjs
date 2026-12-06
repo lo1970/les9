@@ -10,6 +10,7 @@ export default tseslint.config(
       '**/.next/**',
       '**/.expo/**',
       '**/coverage/**',
+      '**/out/**',
       'pnpm-lock.yaml',
     ],
   },

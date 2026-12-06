@@ -4,7 +4,7 @@
  * `en` peut rester partiel : l'anglais n'est pas une langue du MVP.
  */
 export const fr = {
-  'app.name': 'Les Neufs',
+  'app.name': 'Les9',
   'app.tagline': 'Squelette local, en français et en néerlandais.',
   'home.kicker': 'Squelette',
   'home.title': 'Les9',
@@ -85,7 +85,7 @@ export const fr = {
 export type MessageKey = keyof typeof fr;
 
 export const nl = {
-  'app.name': 'Les Neufs',
+  'app.name': 'Les9',
   'app.tagline': 'Lokaal skelet, in het Frans en het Nederlands.',
   'home.kicker': 'Skelet',
   'home.title': 'Les9',
@@ -167,7 +167,7 @@ export const nl = {
 
 /** Catalogue anglais incomplet, volontairement hors MVP. */
 export const en: Partial<Record<MessageKey, string>> = {
-  'app.name': 'Les Neufs',
+  'app.name': 'Les9',
   'home.title': 'Les9',
   'api.notFound': 'Resource not found.',
   'web.notFound': 'This page does not exist.',

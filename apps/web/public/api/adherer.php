@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Adhésion Les Neufs. PHP 8, sans Node.
+ * Adhésion Les9. PHP 8, sans Node.
  * TODO : aucun e-mail n'est envoyé.
  */
 

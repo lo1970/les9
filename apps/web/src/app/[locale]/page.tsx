@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!isRequiredLocale(locale)) {
     return {};
   }
-  return pageMeta(locale, '', 'Les Neufs', loadDossier().slogan);
+  return pageMeta(locale, '', 'Les9', loadDossier().slogan);
 }
 
 export default async function HomePage({ params }: PageProps) {
@@ -28,7 +28,7 @@ export default async function HomePage({ params }: PageProps) {
   return (
     <SourcePage locale={locale}>
       <header className="hero">
-        <h1>Les Neufs</h1>
+        <h1>Les9</h1>
         <p className="slogan">{dossier.slogan}</p>
       </header>
       <section className="block">

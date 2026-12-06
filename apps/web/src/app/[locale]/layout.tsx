@@ -16,10 +16,10 @@ export const dynamicParams = false;
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Les Neufs',
-    template: '%s · Les Neufs',
+    default: 'Les9',
+    template: '%s · Les9',
   },
-  applicationName: 'Les Neufs',
+  applicationName: 'Les9',
   robots: { index: true, follow: true },
   icons: { icon: '/favicon.svg' },
 };

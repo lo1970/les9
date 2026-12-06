@@ -13,7 +13,7 @@ export function pageMeta(
   const french = slug ? `${SITE_URL}/fr/${slug}/` : `${SITE_URL}/fr/`;
   const dutch = slug ? `${SITE_URL}/nl/${slug}/` : `${SITE_URL}/nl/`;
   const url = `${SITE_URL}${path}`;
-  const fullTitle = slug ? `${title} · Les Neufs` : title;
+  const fullTitle = slug ? `${title} · Les9` : title;
   return {
     title: slug ? title : { absolute: title },
     description,
@@ -29,10 +29,10 @@ export function pageMeta(
       title: fullTitle,
       description,
       url,
-      siteName: 'Les Neufs',
+      siteName: 'Les9',
       locale: locale === 'nl' ? 'nl_BE' : 'fr_BE',
       type: 'website',
-      images: [{ url: '/logo.png', alt: 'Les Neufs' }],
+      images: [{ url: '/logo.png', alt: 'Les9' }],
     },
   };
 }

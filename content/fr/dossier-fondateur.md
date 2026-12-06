@@ -1,14 +1,14 @@
-# LES NEUFS — Dossier Fondateur
+# LES9 — Dossier Fondateur
 
 > Zéro dogme, 100 % liberté, toujours vers l'avant.
 
 ## I. Manifeste & Présentation du Mouvement
 
-Les Neufs est un mouvement citoyen d'idées et d'influence européen d'« extrême centre ». Comme l'avant-centre sur un terrain de football, il occupe l'axe, dépasse les clivages partisans et joue collectif pour tracer un cap ambitieux et pragmatique pour nos sociétés.
+Les9 est un mouvement citoyen d'idées et d'influence européen d'« extrême centre ». Comme l'avant-centre sur un terrain de football, il occupe l'axe, dépasse les clivages partisans et joue collectif pour tracer un cap ambitieux et pragmatique pour nos sociétés.
 
 ### 1. Notre nature et notre méthode : au-delà des partis, changer la société par le bas
 
-- **Pas un parti politique, une alliance de convictions** : Les Neufs ne présente aucun candidat aux élections. Il s'adresse aussi bien aux citoyens engagés dans différents partis qui partagent nos valeurs qu'à la société civile : chercheurs, enseignants, chefs d'entreprise, travailleurs et simples citoyens.
+- **Pas un parti politique, une alliance de convictions** : Les9 ne présente aucun candidat aux élections. Il s'adresse aussi bien aux citoyens engagés dans différents partis qui partagent nos valeurs qu'à la société civile : chercheurs, enseignants, chefs d'entreprise, travailleurs et simples citoyens.
 - **Un socle de valeurs non négociables** : l'adhésion est ouverte à toutes celles et ceux qui se reconnaissent pleinement dans nos principes fondateurs. Les méthodes et les solutions se débattent librement ; les valeurs, elles, ne se négocient pas.
 - **Du terrain à l'influence européenne** : nous voulons transformer la société par le bas, en partant des citoyens, des territoires et des nations, et pas uniquement par le haut. Ensemble, nous définissons une vision de long terme, identifions les chantiers prioritaires et menons un travail de plaidoyer et de lobbying d'intérêt général pour faire évoluer les décisions à chaque échelon.
 
@@ -36,24 +36,24 @@ Les Neufs est un mouvement citoyen d'idées et d'influence européen d'« extrê
 
 ## II. Version courte (pour page d'accueil, plaquette ou réseaux)
 
-> **Les Neufs — Zéro dogme, 100 % liberté, toujours vers l'avant.**
+> **Les9 — Zéro dogme, 100 % liberté, toujours vers l'avant.**
 >
-> Mouvement citoyen d'idées et d'influence européen d'extrême centre. Les Neufs n'est pas un parti politique : c'est une alliance ouverte aux citoyens de tous horizons partisans ainsi qu'aux chercheurs, professeurs, entrepreneurs et acteurs de la société civile qui se reconnaissent dans nos principes non négociables. En partant des citoyens et des nations pour peser jusqu'à l'échelle européenne, nous défendons les libertés individuelles, l'égalité stricte entre les personnes, la neutralité de l'État, la pointe du progrès (recherche, innovation, créativité, entrepreneuriat), une écologie de technologie et de sobriété, un bouclier social (enseignement, sécurité, santé accessible) adossé à un minimum de travail rémunéré pour chacun (hors maladie et retraite), et une fiscalité européenne harmonisée par tranches sur tous les revenus globalisés.
+> Mouvement citoyen d'idées et d'influence européen d'extrême centre. Les9 n'est pas un parti politique : c'est une alliance ouverte aux citoyens de tous horizons partisans ainsi qu'aux chercheurs, professeurs, entrepreneurs et acteurs de la société civile qui se reconnaissent dans nos principes non négociables. En partant des citoyens et des nations pour peser jusqu'à l'échelle européenne, nous défendons les libertés individuelles, l'égalité stricte entre les personnes, la neutralité de l'État, la pointe du progrès (recherche, innovation, créativité, entrepreneuriat), une écologie de technologie et de sobriété, un bouclier social (enseignement, sécurité, santé accessible) adossé à un minimum de travail rémunéré pour chacun (hors maladie et retraite), et une fiscalité européenne harmonisée par tranches sur tous les revenus globalisés.
 
-## III. Charte des Valeurs — Les Neufs
+## III. Charte des Valeurs — Les9
 
 ### Préambule
 
-Les Neufs est un mouvement citoyen d'idées et d'influence d'extrême centre. Comme l'avant-centre sur un terrain de football, il occupe l'axe, refuse les postures figées des ailes idéologiques et joue collectif pour porter nos sociétés vers le progrès.
+Les9 est un mouvement citoyen d'idées et d'influence d'extrême centre. Comme l'avant-centre sur un terrain de football, il occupe l'axe, refuse les postures figées des ailes idéologiques et joue collectif pour porter nos sociétés vers le progrès.
 
-Les Neufs n'est pas un parti politique et ne présente aucun candidat aux élections. C'est une alliance ouverte aux citoyens de tous horizons partisans ainsi qu'aux acteurs de la société civile — chercheurs, enseignants, entrepreneurs, travailleurs et citoyens engagés. Nous voulons transformer la société par le bas, en partant des citoyens, du terrain et des nations, et pas uniquement par le haut à l'échelle européenne. Ensemble, nous définissons une vision de long terme, identifions les chantiers prioritaires et agissons par la mobilisation citoyenne, le plaidoyer et le lobbying d'intérêt général pour faire évoluer les décisions à chaque échelon.
+Les9 n'est pas un parti politique et ne présente aucun candidat aux élections. C'est une alliance ouverte aux citoyens de tous horizons partisans ainsi qu'aux acteurs de la société civile — chercheurs, enseignants, entrepreneurs, travailleurs et citoyens engagés. Nous voulons transformer la société par le bas, en partant des citoyens, du terrain et des nations, et pas uniquement par le haut à l'échelle européenne. Ensemble, nous définissons une vision de long terme, identifions les chantiers prioritaires et agissons par la mobilisation citoyenne, le plaidoyer et le lobbying d'intérêt général pour faire évoluer les décisions à chaque échelon.
 
 La méthode et les solutions se débattent librement. Les principes ci-dessous constituent en revanche notre socle commun : ils ne sont pas négociables.
 
 ### Les 10 principes non négociables
 
 **Article 1 — Le rejet de tous les dogmes**
-Adhérer aux Neufs, c'est refuser toute idéologie figée, qu'elle vienne de la droite, de la gauche ou de tout autre courant. Chaque proposition est évaluée à l'aune de son efficacité réelle, de sa faisabilité et de sa cohérence avec la liberté et la dignité humaine.
+Adhérer à Les9, c'est refuser toute idéologie figée, qu'elle vienne de la droite, de la gauche ou de tout autre courant. Chaque proposition est évaluée à l'aune de son efficacité réelle, de sa faisabilité et de sa cohérence avec la liberté et la dignité humaine.
 
 **Article 2 — Les libertés individuelles et la responsabilité**
 Chaque personne dispose de libertés fondamentales inaliénables : liberté de conscience, d'expression, de vie privée, de circulation et d'initiative. Ces libertés s'exercent dans le respect des droits d'autrui et des règles communes.
@@ -87,7 +87,7 @@ Le progrès durable ne s'impose pas uniquement d'en haut. Nous agissons pour tra
 
 ### Engagement du membre
 
-> « En signant cette charte, je déclare me reconnaître pleinement dans l'esprit et les dix principes non négociables des Neufs. Je m'engage à contribuer de manière constructive, respectueuse et sans dogmatisme aux travaux du mouvement, dans le respect du pluralisme des parcours, des nations et de l'intérêt général européen. »
+> « En signant cette charte, je déclare me reconnaître pleinement dans l'esprit et les dix principes non négociables de Les9. Je m'engage à contribuer de manière constructive, respectueuse et sans dogmatisme aux travaux du mouvement, dans le respect du pluralisme des parcours, des nations et de l'intérêt général européen. »
 
 ## IV. Feuille de route stratégique
 
@@ -120,14 +120,14 @@ Le progrès durable ne s'impose pas uniquement d'en haut. Nous agissons pour tra
 
 ### 1. Identité et positionnement
 
-**Pourquoi vous appeler « Les Neufs » ?**
+**Pourquoi vous appeler « Les9 » ?**
 En référence au numéro 9, l'avant-centre dans une équipe de football. Sur le terrain, le 9 n'est ni collé aux lignes de touche (les extrêmes), ni cantonné à un jeu défensif : il occupe l'axe, lit les espaces, fait jouer le collectif et porte le jeu vers l'avant.
 
 **Qu'entendez-vous par « extrême centre » ?**
 Le centre n'est ni l'indécision ni le compromis mou. Il est « extrême » parce qu'il est radical dans son rejet de tous les dogmes et intransigeant sur ses principes : libertés individuelles maximales, égalité stricte, neutralité de l'État, contribution par le travail et priorité au progrès.
 
 **Êtes-vous un nouveau parti politique ?**
-Non. Les Neufs ne présente aucun candidat aux élections. C'est un mouvement citoyen d'idées et d'influence qui agit sur le long terme par la réflexion, le plaidoyer et le lobbying d'intérêt général.
+Non. Les9 ne présente aucun candidat aux élections. C'est un mouvement citoyen d'idées et d'influence qui agit sur le long terme par la réflexion, le plaidoyer et le lobbying d'intérêt général.
 
 **Puis-je adhérer si je suis déjà dans un parti politique — ou si je n'en veux aucun ?**
 Oui, dans les deux cas. Nous rassemblons des citoyens de tous horizons partisans ainsi que des acteurs de la société civile (chercheurs, professeurs, chefs d'entreprise, citoyens), à condition d'adhérer pleinement aux principes non négociables de la Charte.
@@ -164,5 +164,5 @@ Tous les revenus — du travail, du capital et de toute source transfrontalière
 **Voulez-vous tout décider depuis Bruxelles ou depuis les capitales nationales ?**
 Exactement l'inverse. Nous voulons changer la société par le bas, en partant des citoyens, des territoires et des nations. L'échelon européen sert de levier pour les grands enjeux communs (harmonisation fiscale, recherche, standards de liberté), mais l'impulsion part du terrain.
 
-**Comment participer aux Neufs ?**
+**Comment participer à Les9 ?**
 Il suffit de s'inscrire directement sur le site internet du mouvement en adhérant aux principes non négociables de la Charte. Une fois membre, chacun peut rejoindre les groupes thématiques ou nationaux, contribuer aux travaux d'idées et participer aux actions de plaidoyer.
